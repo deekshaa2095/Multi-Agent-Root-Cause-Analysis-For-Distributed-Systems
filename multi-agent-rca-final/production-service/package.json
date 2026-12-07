@@ -1,0 +1,17 @@
+{
+  "name": "production-service",
+  "version": "1.0.0",
+  "description": "Layer 1 — production application service for Multi-Agent RCA",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon --watch routes server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "productionService": {
+    "port": 3001,
+    "host": "localhost",
+    "logFile": "../logs/rca.log"
+  },
+  "trafficGenerator": {
+    "intervalMs": 800,
+    "baseUrl": "http://localhost:3001"
+  },
+  "logAgent": {
+    "watchFile": "../logs/rca.log",
+    "consecutiveThreshold": 3,
+    "windowSize": 10
+  },
+  "socketServer": {
+    "port": 3002
+  },
+  "layer34Api": {
+    "port": 5001,
+    "url": "http://localhost:5001"
+  },
+  "actionAgent": {
+    "port": 3003,
+    "url": "http://localhost:3003"
+  },
+  "chromadb": {
+    "path": "./chroma_store",
+    "collection": "rca-commits"
+  },
+  "ollama": {
+    "baseUrl": "http://localhost:11434",
+    "embedModel": "nomic-embed-text",
+    "llmModel": "llama3:8b",
+    "temperature": 0.05
+  },
+  "consensus": {
+    "confidenceThreshold": 0.55,
+    "semanticMinScore": 0.25,
+    "temporalMaxHours": 24
+  }
+}
